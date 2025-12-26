@@ -1,0 +1,17 @@
+build/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+.cache/
+
+*.o
+*.a
+*.so
+*.out
+
+cert.key
+cert.crt
